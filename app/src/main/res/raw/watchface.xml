@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="450" height="450" clipShape="CIRCLE">
+    <Metadata key="CLOCK_TYPE" value="ANALOG" />
+    <Scene backgroundColor="#ff000000">
+        <PartImage x="0" y="0" width="450" height="450">
+            <Image resource="dial" />
+        </PartImage>
+        <AnalogClock x="0" y="0" width="450" height="450">
+            <HourHand resource="hour" x="216" y="54" width="18" height="176" pivotX="0.5" pivotY="0.972" />
+            <MinuteHand resource="minute" x="218" y="26" width="14" height="205" pivotX="0.5" pivotY="0.971" />
+            <SecondHand resource="second" x="222" y="17" width="5" height="214" pivotX="0.5" pivotY="0.972">
+                <Variant mode="AMBIENT" target="alpha" value="0" />
+                <Sweep frequency="1" />
+            </SecondHand>
+        </AnalogClock>
+        <PartImage x="214" y="214" width="22" height="22">
+            <Image resource="center_cap" />
+        </PartImage>
+    </Scene>
+</WatchFace>
